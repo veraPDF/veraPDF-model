@@ -198,6 +198,10 @@ type SAP extends SAStructElem {
 
 % <L> structure element
 type SAL extends SAStructElem {
+    % value of the ListNumbering attribute
+    property ListNumbering: String;
+    % true if this list is ordered
+    property isOrderedList: Boolean;
 }
 
 % <LI> structure element
