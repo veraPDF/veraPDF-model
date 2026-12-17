@@ -78,8 +78,14 @@ type JPEG2000 extends External {
 	property colrEnumCS: Integer;
 	% image bit depth
 	property bitDepth: Integer;
-	% true if the 'bpcc' box is present and, thus, the bit depth is not constant across all components
+	% true if the 'bpcc' box is present
 	property bpccBoxPresent: Boolean;
+	% minimum bit depth of JPEG2000 codestream components, or null if unavailable
+	property minComponentBitDepth: Integer;
+	% maximum bit depth of JPEG2000 codestream components, or null if unavailable
+	property maxComponentBitDepth: Integer;
+	% true if colour channels have the same bit depth, or null if unavailable
+	property colorChannelBitDepthsEqual: Boolean;
 	% true, if Image XObject has /ColorSpace entry, which means that colr box in JPEG2000 should be ignored
 	property hasColorSpace: Boolean;
 }
