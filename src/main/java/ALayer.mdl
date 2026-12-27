@@ -6500,7 +6500,6 @@ type AArrayOfCIDGlyphMetricsW2Entry extends AObject {
 	link Entry : AArrayOfNumbersGeneral?;
 	property Type : String;
 	property HasTypeArray : Boolean;
-	property HasTypeInteger : Boolean;
 	property HasTypeNumber : Boolean;
 	property ArraySize : Integer;
 }
@@ -6509,7 +6508,6 @@ type AArrayOfCIDGlyphMetricsWEntry extends AObject {
 	link Entry : AArrayOfNumbersGeneral?;
 	property Type : String;
 	property HasTypeArray : Boolean;
-	property HasTypeInteger : Boolean;
 	property HasTypeNumber : Boolean;
 }
 
@@ -9541,7 +9539,6 @@ type ADPMEntry extends AObject {
 	property HasTypeBoolean : Boolean;
 	property HasTypeDate : Boolean;
 	property HasTypeDictionary : Boolean;
-	property HasTypeInteger : Boolean;
 	property HasTypeName : Boolean;
 	property HasTypeNumber : Boolean;
 	property HasTypeStringText : Boolean;
@@ -9637,7 +9634,6 @@ type AData extends AObject {
 	property PrivateHasTypeArray : Boolean;
 	property PrivateHasTypeBoolean : Boolean;
 	property PrivateHasTypeDictionary : Boolean;
-	property PrivateHasTypeInteger : Boolean;
 	property PrivateHasTypeName : Boolean;
 	property PrivateHasTypeNumber : Boolean;
 	property PrivateHasTypeStream : Boolean;
@@ -9651,7 +9647,6 @@ type ADataEntry extends AObject {
 	property HasTypeArray : Boolean;
 	property HasTypeBoolean : Boolean;
 	property HasTypeDictionary : Boolean;
-	property HasTypeInteger : Boolean;
 	property HasTypeName : Boolean;
 	property HasTypeNumber : Boolean;
 	property HasTypeStream : Boolean;
@@ -16350,7 +16345,6 @@ type ARichMediaCommand extends AObject {
 	property AType : String;
 	property AHasTypeArray : Boolean;
 	property AHasTypeBoolean : Boolean;
-	property AHasTypeInteger : Boolean;
 	property AHasTypeNumber : Boolean;
 	property AHasTypeStringText : Boolean;
 	property containsC : Boolean;
@@ -16369,7 +16363,6 @@ type ARichMediaCommandArray extends AObject {
 type ARichMediaCommandArrayEntry extends AObject {
 	property Type : String;
 	property HasTypeBoolean : Boolean;
-	property HasTypeInteger : Boolean;
 	property HasTypeNumber : Boolean;
 	property HasTypeStringText : Boolean;
 }
