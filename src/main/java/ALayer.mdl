@@ -13317,6 +13317,7 @@ type AMac extends AObject {
 	property containsSubtype : Boolean;
 	property SubtypeType : String;
 	property SubtypeHasTypeInteger : Boolean;
+	property SubtypeHasTypeString : Boolean;
 }
 
 type AMarkInfo extends AObject {
