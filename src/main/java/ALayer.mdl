@@ -3385,6 +3385,7 @@ type AAnnotPopup extends AObject {
 	property PType : String;
 	property PHasTypeDictionary : Boolean;
 	property containsParent : Boolean;
+	property isParentIndirect : Boolean;
 	property ParentType : String;
 	property ParentHasTypeDictionary : Boolean;
 	property containsRect : Boolean;
