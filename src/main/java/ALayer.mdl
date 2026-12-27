@@ -3611,7 +3611,7 @@ type AAnnotRedact extends AObject {
 	link Border : AArrayOf_4AnnotBorderCharacteristics?;
 	link C : AArrayOf_4NumbersColorAnnotation?;
 	link ExData : Object?;
-	link IC : AArrayOf_4NumbersColorAnnotation?;
+	link IC : AArrayOf_3RGBNumbers?;
 	link IRT : Object?;
 	link OC : Object?;
 	link P : APageObject?;
