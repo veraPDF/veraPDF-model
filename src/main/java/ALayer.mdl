@@ -955,7 +955,6 @@ type AAFFileSpecification extends AObject {
 	property containsFS : Boolean;
 	property FSType : String;
 	property FSHasTypeName : Boolean;
-	property FSNameValue : String;
 	property containsID : Boolean;
 	property entryIDType : String;
 	property entryIDHasTypeArray : Boolean;
@@ -1279,7 +1278,6 @@ type AActionNamed extends AObject {
 	property containsN : Boolean;
 	property NType : String;
 	property NHasTypeName : Boolean;
-	property NNameValue : String;
 	property containsNext : Boolean;
 	property NextType : String;
 	property NextHasTypeArray : Boolean;
@@ -2234,7 +2232,6 @@ type AAnnotFileAttachment extends AObject {
 	property containsName : Boolean;
 	property NameType : String;
 	property NameHasTypeName : Boolean;
-	property NameNameValue : String;
 	property containsOC : Boolean;
 	property OCType : String;
 	property OCHasTypeDictionary : Boolean;
@@ -3458,7 +3455,6 @@ type AAnnotPrinterMark extends AObject {
 	property containsMN : Boolean;
 	property MNType : String;
 	property MNHasTypeName : Boolean;
-	property MNNameValue : String;
 	property containsNM : Boolean;
 	property NMType : String;
 	property NMHasTypeStringText : Boolean;
@@ -4381,7 +4377,6 @@ type AAnnotStamp extends AObject {
 	property containsName : Boolean;
 	property NameType : String;
 	property NameHasTypeName : Boolean;
-	property NameNameValue : String;
 	property containsOC : Boolean;
 	property OCType : String;
 	property OCHasTypeDictionary : Boolean;
@@ -6570,7 +6565,6 @@ type AArrayOfCIP4_ChannelUsage extends AObject {
 type AArrayOfCIP4_ChannelUsageEntry extends AObject {
 	property Type : String;
 	property HasTypeName : Boolean;
-	property NameValue : String;
 }
 
 type AArrayOfCIP4_Coatings extends AObject {
@@ -6611,7 +6605,6 @@ type AArrayOfCIP4_ContactTypes extends AObject {
 type AArrayOfCIP4_ContactTypesEntry extends AObject {
 	property Type : String;
 	property HasTypeName : Boolean;
-	property NameValue : String;
 }
 
 type AArrayOfCIP4_FinishedDimensions extends AObject {
@@ -8267,7 +8260,6 @@ type ACIP4_Address extends AObject {
 	property containsCIP4_AddressUsage : Boolean;
 	property CIP4_AddressUsageType : String;
 	property CIP4_AddressUsageHasTypeName : Boolean;
-	property CIP4_AddressUsageNameValue : String;
 	property containsCIP4_City : Boolean;
 	property CIP4_CityType : String;
 	property CIP4_CityHasTypeString : Boolean;
@@ -8404,7 +8396,6 @@ type ACIP4_ComChannel extends AObject {
 	property containsCIP4_ChannelType : Boolean;
 	property CIP4_ChannelTypeType : String;
 	property CIP4_ChannelTypeHasTypeName : Boolean;
-	property CIP4_ChannelTypeNameValue : String;
 	property containsCIP4_ChannelUsage : Boolean;
 	property CIP4_ChannelUsageType : String;
 	property CIP4_ChannelUsageHasTypeArray : Boolean;
@@ -8470,7 +8461,6 @@ type ACIP4_FoldingIntent extends AObject {
 	property containsCIP4_FoldCatalog : Boolean;
 	property CIP4_FoldCatalogType : String;
 	property CIP4_FoldCatalogHasTypeName : Boolean;
-	property CIP4_FoldCatalogNameValue : String;
 	property containsCIP4_Orientation : Boolean;
 	property CIP4_OrientationType : String;
 	property CIP4_OrientationHasTypeName : Boolean;
@@ -8539,7 +8529,6 @@ type ACIP4_Intent extends AObject {
 	property containsCIP4_ProductType : Boolean;
 	property CIP4_ProductTypeType : String;
 	property CIP4_ProductTypeHasTypeName : Boolean;
-	property CIP4_ProductTypeNameValue : String;
 	property containsCIP4_ProductionIntent : Boolean;
 	property CIP4_ProductionIntentType : String;
 	property CIP4_ProductionIntentHasTypeDictionary : Boolean;
@@ -9139,7 +9128,6 @@ type ACertSeedValue extends AObject {
 	property containsURLType : Boolean;
 	property URLTypeType : String;
 	property URLTypeHasTypeName : Boolean;
-	property URLTypeNameValue : String;
 }
 
 type ACharProcMap extends AObject {
@@ -14245,7 +14233,6 @@ type ANavigator extends AObject {
 	property LayoutType : String;
 	property LayoutHasTypeArray : Boolean;
 	property LayoutHasTypeName : Boolean;
-	property LayoutNameValue : String;
 	property containsLoadType : Boolean;
 	property LoadTypeType : String;
 	property LoadTypeHasTypeName : Boolean;
@@ -14659,11 +14646,9 @@ type AOptContentCreatorInfo extends AObject {
 	property containsSubType : Boolean;
 	property SubTypeType : String;
 	property SubTypeHasTypeName : Boolean;
-	property SubTypeNameValue : String;
 	property containsSubtype : Boolean;
 	property SubtypeType : String;
 	property SubtypeHasTypeName : Boolean;
-	property SubtypeNameValue : String;
 }
 
 type AOptContentExport extends AObject {
@@ -17245,7 +17230,6 @@ type ASignature extends AObject {
 	property isFilterIndirect : Boolean;
 	property FilterType : String;
 	property FilterHasTypeName : Boolean;
-	property FilterNameValue : String;
 	property containsLocation : Boolean;
 	property isLocationIndirect : Boolean;
 	property LocationType : String;
@@ -18744,7 +18728,6 @@ type AViewerPreferences extends AObject {
 	property containsPrintScaling : Boolean;
 	property PrintScalingType : String;
 	property PrintScalingHasTypeName : Boolean;
-	property PrintScalingNameValue : String;
 	property containsViewArea : Boolean;
 	property ViewAreaType : String;
 	property ViewAreaHasTypeName : Boolean;
